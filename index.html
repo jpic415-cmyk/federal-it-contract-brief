@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Federal IT Contract Brief — Weekly awards &amp; recompetes for NAICS 541512</title>
+<meta name="description" content="Weekly federal IT contract brief for NAICS 541512: new awards, winning vendors, buying agencies, and contracts coming up for recompete. Built from public USAspending.gov data.">
+<style>
+  :root {
+    --navy: #0F2A4A;
+    --navy-2: #173a63;
+    --amber: #B8741A;
+    --amber-soft: #F6EADA;
+    --teal: #1F7A8C;
+    --ink: #1E272E;
+    --grey: #5B6770;
+    --light: #EEF3F7;
+    --line: #D5DDE3;
+    --paper: #FBFAF7;
+    --white: #ffffff;
+    --serif: "Liberation Serif", Georgia, "Times New Roman", serif;
+    --sans: "Liberation Sans", Arial, Helvetica, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.55; }
+  a { color: var(--teal); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  header.site { background: var(--navy); color: #fff; }
+  .nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; gap: 16px; }
+  .brand { font-weight: 700; letter-spacing: .08em; font-size: 14px; text-transform: uppercase; white-space: nowrap; }
+  .brand .nb { white-space: nowrap; }
+  .brand span { color: #F0B35A; }
+  .nav a.btn-small { color: #fff; border: 1px solid rgba(255,255,255,.5); padding: 8px 14px; border-radius: 4px; text-decoration: none; font-size: 14px; white-space: nowrap; }
+  .hero { padding: 56px 0 64px; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .eyebrow { color: #F0B35A; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 14px; }
+  h1 { font-family: var(--serif); font-size: 46px; line-height: 1.12; margin: 0 0 18px; font-weight: 700; }
+  .lead { font-size: 19px; line-height: 1.55; color: #DCE5EE; margin: 0 0 28px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 14px 22px; border-radius: 4px; font-weight: 700; text-decoration: none; font-size: 16px; border: 2px solid transparent; cursor: pointer; font-family: var(--sans); }
+  .btn-primary { background: #E39A3B; color: #1a1a1a; }
+  .btn-ghost { border-color: rgba(255,255,255,.65); color: #fff; }
+  .btn-navy { background: var(--navy); color: #fff; }
+  .hero-note { margin: 16px 0 0; font-size: 14px; color: #B9C7D6; }
+  .brief-card { background: #fff; color: var(--ink); border-radius: 6px; box-shadow: 0 18px 40px rgba(0,0,0,.28); overflow: hidden; }
+  .brief-card .top { background: var(--navy-2); color: #fff; display: flex; justify-content: space-between; padding: 10px 16px; font-size: 11px; letter-spacing: .08em; font-weight: 700; border-bottom: 4px solid var(--amber); }
+  .brief-card .body { padding: 18px 18px 16px; }
+  .brief-card h3 { font-family: var(--serif); margin: 0 0 2px; font-size: 20px; color: var(--navy); }
+  .brief-card .sub { margin: 0 0 12px; font-size: 12px; color: var(--grey); }
+  .brief-card img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+  .brief-card .cap { margin: 10px 0 0; font-size: 12px; color: var(--grey); }
+
+  section { padding: 64px 0; }
+  .kicker { color: var(--amber); font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 10px; }
+  h2 { font-family: var(--serif); color: var(--navy); font-size: 34px; line-height: 1.2; margin: 0 0 14px; }
+  .section-lead { font-size: 17px; color: var(--grey); max-width: 720px; margin: 0 0 32px; }
+
+  .stats { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 40px 0; }
+  .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .stat { padding: 6px 0 6px 16px; border-left: 3px solid var(--amber); }
+  .stat .v { font-family: var(--serif); font-size: 36px; font-weight: 700; color: var(--navy); line-height: 1.1; }
+  .stat .l { font-size: 14px; color: var(--grey); margin-top: 6px; }
+  .stat-src { margin: 22px 0 0; font-size: 13px; color: var(--grey); }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 24px; }
+  .card .num { font-family: var(--serif); color: var(--amber); font-size: 22px; font-weight: 700; }
+  .card h3 { margin: 6px 0 8px; font-size: 19px; color: var(--navy); }
+  .card p { margin: 0; color: var(--ink); font-size: 15px; }
+
+  .inside { background: var(--light); }
+  .inside-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  ul.check { list-style: none; padding: 0; margin: 0; }
+  ul.check li { padding: 10px 0 10px 30px; position: relative; border-bottom: 1px solid var(--line); font-size: 16px; }
+  ul.check li:before { content: ""; position: absolute; left: 4px; top: 17px; width: 10px; height: 10px; border-radius: 50%; background: var(--teal); }
+  .callout { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--teal); border-radius: 6px; padding: 22px 24px; }
+  .callout h3 { margin: 0 0 8px; color: var(--navy); font-size: 19px; }
+  .callout p { margin: 0 0 10px; font-size: 15px; }
+  .callout p:last-child { margin: 0; }
+
+  .pricing { background: var(--navy); color: #fff; }
+  .pricing h2 { color: #fff; }
+  .pricing .section-lead { color: #C9D5E2; }
+  .price-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 32px; align-items: stretch; }
+  .price-card { background: #fff; color: var(--ink); border-radius: 6px; padding: 28px; }
+  .price-card .tag { display: inline-block; background: var(--amber-soft); color: #7a4a0c; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 4px 8px; border-radius: 3px; }
+  .price { font-family: var(--serif); font-size: 52px; color: var(--navy); font-weight: 700; margin: 12px 0 0; line-height: 1; }
+  .price small { font-family: var(--sans); font-size: 17px; color: var(--grey); font-weight: 400; }
+  .price-card ul { padding-left: 18px; margin: 18px 0 0; }
+  .price-card li { margin: 6px 0; font-size: 15px; }
+  form.reserve { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.18); border-radius: 6px; padding: 28px; }
+  form.reserve h3 { margin: 0 0 6px; font-size: 21px; }
+  form.reserve p.hint { margin: 0 0 18px; color: #C9D5E2; font-size: 14px; }
+  .field { margin-bottom: 14px; }
+  label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+  input[type=text], input[type=email] { width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #9fb0c2; font-size: 16px; font-family: var(--sans); background: #fff; color: var(--ink); }
+  .fineprint a.mail-link { color: #F0B35A; font-weight: 700; }
+  .form-msg a { color: var(--teal); font-weight: 700; }
+  .form-msg { display: none; margin: 14px 0 0; padding: 10px 12px; background: #fff; color: var(--navy); border-radius: 4px; font-size: 14px; }
+  .fineprint { margin: 14px 0 0; font-size: 13px; color: #B9C7D6; }
+
+  .faq details { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 14px 18px; margin-bottom: 10px; }
+  .faq summary { cursor: pointer; font-weight: 700; color: var(--navy); font-size: 16px; }
+  .faq details p { margin: 10px 0 0; font-size: 15px; }
+
+  footer { background: #0a1e36; color: #B9C7D6; padding: 36px 0; font-size: 13px; }
+  footer p { margin: 0 0 10px; }
+  footer strong { color: #fff; }
+
+  @media (max-width: 860px) {
+    .hero-grid, .inside-grid, .price-grid { grid-template-columns: 1fr; gap: 32px; }
+    .stat-grid { grid-template-columns: repeat(2, 1fr); }
+    .cards { grid-template-columns: 1fr; }
+    h1 { font-size: 36px; }
+    h2 { font-size: 28px; }
+    .hero { padding: 40px 0 48px; }
+    section { padding: 48px 0; }
+  }
+  @media (max-width: 420px) {
+    .wrap { padding: 0 18px; }
+    h1 { font-size: 31px; }
+    .lead { font-size: 17px; }
+    .stat .v { font-size: 30px; }
+    .nav a.btn-small { display: none; }
+    .brand { font-size: 12px; letter-spacing: .05em; }
+    .btn { width: 100%; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <div class="brand">Federal IT Contract Brief <span class="nb">· NAICS 541512</span></div>
+    <a class="btn-small" href="#founding">Founding member · $99/mo</a>
+  </div>
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">For small federal IT suppliers</p>
+        <h1>See which federal IT contracts were just awarded, and which ones come up for recompete.</h1>
+        <p class="lead">A weekly brief plus a searchable CSV for Computer Systems Design Services (NAICS 541512): new awards, winning vendors, award sizes, buying agencies, and contracts ending in the next 6–18 months.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="sample/sample-brief-it-services-541512.pdf">Download Free Sample Brief</a>
+          <a class="btn btn-ghost" href="#founding">Reserve founding access</a>
+        </div>
+        <p class="hero-note">Free sample, no sign-up. Built from public USAspending.gov award data.</p>
+      </div>
+      <div class="brief-card" aria-label="Sample brief">
+        <div class="top"><span>FEDERAL CONTRACT BRIEF</span><span>IT SERVICES · NAICS 541512</span></div>
+        <div class="body">
+          <h3>Computer Systems Design Services</h3>
+          <p class="sub">Sample brief · page 1 · data as of Dec 28, 2026</p>
+          <img src="assets/sample-page1.png" alt="First page of the sample IT services federal contract brief">
+          <p class="cap">Every figure in the sample comes from USAspending.gov.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat-grid">
+      <div class="stat"><div class="v">14,316</div><div class="l">New prime contract awards in NAICS 541512, Jan 1, 2025 – Dec 28, 2026</div></div>
+      <div class="stat"><div class="v">3,030</div><div class="l">Of those awards end Jun 28, 2027 – Jun 28, 2028, worth $8.10B in current award value</div></div>
+      <div class="stat"><div class="v">2,187</div><div class="l">Recompete-list awards end in September 2027, near the federal fiscal year end</div></div>
+      <div class="stat"><div class="v">589</div><div class="l">Distinct incumbent vendors named on the recompete list</div></div>
+    </div>
+    <p class="stat-src">Source: USAspending.gov, U.S. Department of the Treasury, data as of Dec 28, 2026. Recompete list covers awards with a base award date from Jan 1, 2025 to Dec 28, 2026.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">What you get</p>
+    <h2>A weekly read on one federal IT market</h2>
+    <p class="section-lead">Made for small IT firms that sell to federal agencies and want to know who is buying, who is winning, and what work is coming back up.</p>
+    <div class="cards">
+      <div class="card"><div class="num">01</div><h3>Weekly award brief</h3><p>The latest NAICS 541512 awards with vendor, agency, value, dates, and description, plus a short summary of what changed.</p></div>
+      <div class="card"><div class="num">02</div><h3>Recompete watch</h3><p>Awards whose current end date is 6–18 months out, sorted by value, with the incumbent vendor and buying agency.</p></div>
+      <div class="card"><div class="num">03</div><h3>Searchable CSV</h3><p>The underlying award rows for the category, ready to filter and sort in Excel or Google Sheets.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="inside">
+  <div class="wrap inside-grid">
+    <div>
+      <p class="kicker">Inside the sample</p>
+      <h2>What the free sample brief covers</h2>
+      <ul class="check">
+        <li>Summary of market activity, top winners, typical award size, and biggest buyers</li>
+        <li>The most recent awards, with vendor, agency, value, and end date</li>
+        <li>Top 10 winning vendors and top 10 buying agencies by dollars obligated</li>
+        <li>Award size distribution: median $13,074 in the recent-award sample</li>
+        <li>Largest contracts ending in the next 6–18 months</li>
+        <li>When those recompetes end, and the incumbents holding the most recompete value</li>
+      </ul>
+    </div>
+    <div class="callout">
+      <h3>Timing matters</h3>
+      <p>2,187 of the 3,030 awards on the recompete list (72%) end in September 2027, and 1,615 end on Sep 30, 2027, the last day of the federal fiscal year.</p>
+      <p>1,583 of the September 2027 endings are Department of the Navy awards.</p>
+      <p><a href="sample/it-services-541512-awards-sample.csv" download>Download the sample award CSV</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="founding">
+  <div class="wrap">
+    <p class="kicker">Founding member pre-order</p>
+    <h2>Early access for $99/month</h2>
+    <p class="section-lead">We are opening a small founding group for the weekly NAICS 541512 brief. Nothing is charged on this page.</p>
+    <div class="price-grid">
+      <div class="price-card">
+        <span class="tag">Founding member</span>
+        <p class="price">$99 <small>/ month</small></p>
+        <ul>
+          <li>Weekly IT services award and recompete brief (PDF)</li>
+          <li>Searchable CSV of the category's awards</li>
+          <li>Founding price held while you stay subscribed</li>
+          <li>Cancel anytime</li>
+        </ul>
+      </div>
+      <form class="reserve" id="reserve-form" action="mailto:a93fga3q@mail.grokbot.com" method="get">
+        <h3>Reserve a founding spot</h3>
+        <p class="hint">Fill this in and press the button. It opens a prefilled email in your email app, addressed to us. Nothing is sent until you press send in your email app.</p>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="email">Work email</label>
+          <input type="email" id="email" name="email" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="focus">NAICS focus</label>
+          <input type="text" id="focus" name="focus" value="541512 — Computer Systems Design Services">
+        </div>
+        <button class="btn btn-primary" type="submit">Request founding access · $99/month</button>
+        <p class="form-msg" id="form-msg" role="status"></p>
+        <p class="fineprint">Or email <a class="mail-link" href="mailto:a93fga3q@mail.grokbot.com?subject=Founding%20access%20request%20%E2%80%94%20Federal%20IT%20Contract%20Brief">a93fga3q@mail.grokbot.com</a> directly with your company name and NAICS focus to reserve founding access.</p>
+        <p class="fineprint">No payment is taken on this page.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <p class="kicker">Questions</p>
+    <h2>Good to know</h2>
+    <details open><summary>Where does the data come from?</summary><p>From USAspending.gov, the U.S. Department of the Treasury's public federal spending site, using prime contract awards coded to NAICS 541512.</p></details>
+    <details><summary>Is a recompete date a guarantee that work will be rebid?</summary><p>No. An end date is the current period of performance reported by the agency, and option years can extend it. Task and delivery orders end with their own order period, which may differ from the end of the parent contract.</p></details>
+    <details><summary>Is this a list of open solicitations?</summary><p>No. It is research on past awards and upcoming end dates, for information only. Always check official notices before bidding.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Not affiliated with the U.S. government.</strong> This site and its briefs are independent research. They are not affiliated with, sponsored by, or endorsed by USAspending.gov, the U.S. Department of the Treasury, or any U.S. government agency.</p>
+    <p>Data source: USAspending.gov, U.S. Department of Treasury, Bureau of the Fiscal Service, https://www.usaspending.gov. Accessed 28 Dec. 2026. Award values are obligations, not payments or profit. Agencies report contract actions with a lag, so recent weeks may be incomplete.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var TO = 'a93fga3q@mail.grokbot.com';
+  var form = document.getElementById('reserve-form');
+  var msg = document.getElementById('form-msg');
+  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = val('name'), email = val('email'), company = val('company'), focus = val('focus');
+    var subject = 'Founding access request — Federal IT Contract Brief' + (company ? ' — ' + company : '');
+    var body = [
+      'Hello,',
+      '',
+      'I would like to reserve founding access to the Federal IT Contract Brief ($99/month).',
+      '',
+      'Name: ' + name,
+      'Company: ' + company,
+      'Work email: ' + email,
+      'NAICS focus: ' + focus,
+      '',
+      'Thank you.'
+    ].join('\n');
+    var href = 'mailto:' + TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    msg.innerHTML = '';
+    msg.appendChild(document.createTextNode('Your email app should open with your request filled in. Nothing has been sent yet; press send in your email app to send it. If nothing opened, '));
+    var a = document.createElement('a');
+    a.href = href;
+    a.textContent = 'open the prefilled email';
+    msg.appendChild(a);
+    msg.appendChild(document.createTextNode(' or email ' + TO + ' directly.'));
+    msg.style.display = 'block';
+    window.location.href = href;
+  });
+})();
+</script>
+</body>
+</html>
