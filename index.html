@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Federal IT Contract Brief — Weekly awards &amp; recompetes for NAICS 541512</title>
-<meta name="description" content="Weekly federal IT contract brief for NAICS 541512: new awards, winning vendors, buying agencies, and contracts coming up for recompete. Built from public USAspending.gov data.">
+<title>Gov Contract Brief — Weekly federal contract opportunities for your NAICS codes</title>
+<meta name="description" content="Gov Contract Brief: weekly federal bids and upcoming recompetes matched to up to 3 NAICS codes, plus a monthly PDF brief and CSV. Founding pre-order $49/month. First brief free, no card.">
 <style>
   :root {
     --navy: #0F2A4A;
@@ -94,7 +94,7 @@
   form.reserve p.hint { margin: 0 0 18px; color: #C9D5E2; font-size: 14px; }
   .field { margin-bottom: 14px; }
   label { display: block; font-size: 14px; font-weight: 700; margin-bottom: 6px; }
-  input[type=text], input[type=email] { width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #9fb0c2; font-size: 16px; font-family: var(--sans); background: #fff; color: var(--ink); }
+  input[type=text], input[type=email], textarea { width: 100%; padding: 12px; border-radius: 4px; border: 1px solid #9fb0c2; font-size: 16px; font-family: var(--sans); background: #fff; color: var(--ink); }
   .fineprint a.mail-link { color: #F0B35A; font-weight: 700; }
   .form-msg a { color: var(--teal); font-weight: 700; }
   .form-msg { display: none; margin: 14px 0 0; padding: 10px 12px; background: #fff; color: var(--navy); border-radius: 4px; font-size: 14px; }
@@ -126,31 +126,54 @@
     .brand { font-size: 12px; letter-spacing: .05em; }
     .btn { width: 100%; text-align: center; }
   }
+
+  textarea { min-height: 84px; resize: vertical; }
+  fieldset.plans { border: 0; margin: 0 0 16px; padding: 0; min-width: 0; }
+  fieldset.plans legend { font-size: 14px; font-weight: 700; margin-bottom: 6px; padding: 0; }
+  label.plan { display: flex; align-items: center; gap: 10px; background: #fff; color: var(--ink); border-radius: 4px; padding: 12px; margin-bottom: 8px; font-size: 16px; font-weight: 400; cursor: pointer; }
+  label.plan input { width: 18px; height: 18px; margin: 0; flex: none; accent-color: var(--navy); }
+  .price-sub { margin: 10px 0 0; font-size: 15px; color: var(--grey); }
+  .price-alt { margin: 14px 0 0; padding: 10px 12px; background: var(--light); border-radius: 4px; font-size: 15px; }
+  .price-note { margin: 16px 0 0; font-size: 13px; color: var(--grey); }
+  .compare { margin: 28px 0 0; max-width: 820px; font-size: 14px; color: #C9D5E2; }
+  .compare a { color: #F0B35A; }
+  .examples { margin: 22px 0 0; font-size: 15px; color: var(--grey); }
+  .snap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 0; padding: 0; list-style: none; }
+  .snap li { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--teal); border-radius: 4px; padding: 16px 18px; font-size: 15px; }
+  .snap strong { display: block; color: var(--navy); margin-bottom: 4px; }
+  .fineprint, .form-msg { overflow-wrap: anywhere; }
+  .snap-wrap { padding-top: 0; }
+  @media (max-width: 860px) { .snap { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 420px) {
+    .snap { grid-template-columns: 1fr; }
+    form.reserve, .price-card { padding: 20px; }
+    .brief-card .top { gap: 8px; font-size: 10px; }
+  }
 </style>
 </head>
 <body>
 <header class="site">
   <div class="wrap nav">
-    <div class="brand">Federal IT Contract Brief <span class="nb">· NAICS 541512</span></div>
-    <a class="btn-small" href="#founding">Founding member · $99/mo</a>
+    <div class="brand">Gov Contract <span class="nb">Brief</span></div>
+    <a class="btn-small" href="#founding" data-plan="free">Get a free brief</a>
   </div>
   <div class="wrap hero">
     <div class="hero-grid">
       <div>
-        <p class="eyebrow">For small federal IT suppliers</p>
-        <h1>See which federal IT contracts were just awarded, and which ones come up for recompete.</h1>
-        <p class="lead">A weekly brief plus a searchable CSV for Computer Systems Design Services (NAICS 541512): new awards, winning vendors, award sizes, buying agencies, and contracts ending in the next 6–18 months.</p>
+        <p class="eyebrow">Federal contract research for small businesses</p>
+        <h1>Federal bids and recompetes for your industry, picked out for you.</h1>
+        <p class="lead">Choose up to 3 NAICS codes. At launch, you get a ranked list of new bids and upcoming recompetes every Monday, plus a monthly PDF brief and a sortable spreadsheet. No software to learn.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="sample/sample-brief-it-services-541512.pdf">Download Free Sample Brief</a>
-          <a class="btn btn-ghost" href="#founding">Reserve founding access</a>
+          <a class="btn btn-primary" href="#founding" data-plan="free">Get your first brief free</a>
+          <a class="btn btn-ghost" href="sample/sample-brief-it-services-541512.pdf">View a sample brief</a>
         </div>
-        <p class="hero-note">Free sample, no sign-up. Built from public USAspending.gov award data.</p>
+        <p class="hero-note">First brief free, no card needed. Founding pre-order $49/month or $490/year. Deliveries start at launch.</p>
       </div>
       <div class="brief-card" aria-label="Sample brief">
-        <div class="top"><span>FEDERAL CONTRACT BRIEF</span><span>IT SERVICES · NAICS 541512</span></div>
+        <div class="top"><span>SAMPLE BRIEF</span><span>IT SERVICES · NAICS 541512</span></div>
         <div class="body">
           <h3>Computer Systems Design Services</h3>
-          <p class="sub">Sample brief · page 1 · data as of Dec 28, 2026</p>
+          <p class="sub">Example sample · page 1 · data as of Dec 28, 2026</p>
           <img src="assets/sample-page1.png" alt="First page of the sample IT services federal contract brief">
           <p class="cap">Every figure in the sample comes from USAspending.gov.</p>
         </div>
@@ -161,6 +184,7 @@
 
 <div class="stats">
   <div class="wrap">
+    <p class="kicker">From the IT services sample (NAICS 541512)</p>
     <div class="stat-grid">
       <div class="stat"><div class="v">14,316</div><div class="l">New prime contract awards in NAICS 541512, Jan 1, 2025 – Dec 28, 2026</div></div>
       <div class="stat"><div class="v">3,030</div><div class="l">Of those awards end Jun 28, 2027 – Jun 28, 2028, worth $8.10B in current award value</div></div>
@@ -173,14 +197,29 @@
 
 <section>
   <div class="wrap">
-    <p class="kicker">What you get</p>
-    <h2>A weekly read on one federal IT market</h2>
-    <p class="section-lead">Made for small IT firms that sell to federal agencies and want to know who is buying, who is winning, and what work is coming back up.</p>
+    <p class="kicker">What you get at launch</p>
+    <h2>The research done for you, in your inbox</h2>
+    <p class="section-lead">Made for small federal suppliers who don't have time to search contract databases every week.</p>
     <div class="cards">
-      <div class="card"><div class="num">01</div><h3>Weekly award brief</h3><p>The latest NAICS 541512 awards with vendor, agency, value, dates, and description, plus a short summary of what changed.</p></div>
-      <div class="card"><div class="num">02</div><h3>Recompete watch</h3><p>Awards whose current end date is 6–18 months out, sorted by value, with the incumbent vendor and buying agency.</p></div>
-      <div class="card"><div class="num">03</div><h3>Searchable CSV</h3><p>The underlying award rows for the category, ready to filter and sort in Excel or Google Sheets.</p></div>
+      <div class="card"><div class="num">01</div><h3>Your 3 NAICS codes</h3><p>Pick any 3 NAICS industry codes that match the work you do. Your brief is built around those codes.</p></div>
+      <div class="card"><div class="num">02</div><h3>Weekly Monday email</h3><p>New bids and upcoming recompetes matched to your codes, ranked by fit.</p></div>
+      <div class="card"><div class="num">03</div><h3>Monthly PDF and spreadsheet</h3><p>A monthly PDF brief on your markets, with a CSV spreadsheet you can sort and filter in Excel or Google Sheets.</p></div>
     </div>
+    <p class="examples">Examples we've analyzed include IT services (541512), janitorial services (561720), and translation and interpretation (541930). You are not limited to these.</p>
+  </div>
+</section>
+
+<section class="snap-wrap">
+  <div class="wrap">
+    <p class="kicker">Incumbent snapshot</p>
+    <h2>Know who holds each recompete now</h2>
+    <p class="section-lead">Every recompete we send will include a short snapshot of the current contract.</p>
+    <ul class="snap">
+      <li><strong>Current holder</strong>The company that holds the award today.</li>
+      <li><strong>Value</strong>The award value reported for the contract.</li>
+      <li><strong>Agency</strong>The federal agency buying the work.</li>
+      <li><strong>End date</strong>When the current period of performance ends.</li>
+    </ul>
   </div>
 </section>
 
@@ -188,7 +227,7 @@
   <div class="wrap inside-grid">
     <div>
       <p class="kicker">Inside the sample</p>
-      <h2>What the free sample brief covers</h2>
+      <h2>What the sample IT brief covers</h2>
       <ul class="check">
         <li>Summary of market activity, top winners, typical award size, and biggest buyers</li>
         <li>The most recent awards, with vendor, agency, value, and end date</li>
@@ -200,9 +239,10 @@
     </div>
     <div class="callout">
       <h3>Timing matters</h3>
-      <p>2,187 of the 3,030 awards on the recompete list (72%) end in September 2027, and 1,615 end on Sep 30, 2027, the last day of the federal fiscal year.</p>
+      <p>2,187 of the 3,030 awards on the IT recompete list (72%) end in September 2027, and 1,615 end on Sep 30, 2027, the last day of the federal fiscal year.</p>
       <p>1,583 of the September 2027 endings are Department of the Navy awards.</p>
-      <p><a href="sample/it-services-541512-awards-sample.csv" download>Download the sample award CSV</a></p>
+      <p>This sample covers past awards and upcoming end dates. It does not include new bids.</p>
+      <p><a href="sample/sample-brief-it-services-541512.pdf">Open the sample PDF</a><br><a href="sample/it-services-541512-awards-sample.csv" download>Download the sample award CSV</a></p>
     </div>
   </div>
 </section>
@@ -210,44 +250,56 @@
 <section class="pricing" id="founding">
   <div class="wrap">
     <p class="kicker">Founding member pre-order</p>
-    <h2>Early access for $99/month</h2>
-    <p class="section-lead">We are opening a small founding group for the weekly NAICS 541512 brief. Nothing is charged on this page.</p>
+    <h2>$49/month founding price, locked for life</h2>
+    <p class="section-lead">Gov Contract Brief has not launched yet. This is a founding-member pre-order, and regular deliveries start at launch. Start with a free first brief for your codes.</p>
     <div class="price-grid">
       <div class="price-card">
-        <span class="tag">Founding member</span>
-        <p class="price">$99 <small>/ month</small></p>
+        <span class="tag">Founding member pre-order</span>
+        <p class="price">$49 <small>/ month</small></p>
+        <p class="price-sub">Locked for life while you stay subscribed. The planned regular price is $79/month.</p>
+        <p class="price-alt"><strong>Or $490/year</strong> paid annually.</p>
         <ul>
-          <li>Weekly IT services award and recompete brief (PDF)</li>
-          <li>Searchable CSV of the category's awards</li>
-          <li>Founding price held while you stay subscribed</li>
+          <li>Any 3 NAICS industry codes</li>
+          <li>Weekly Monday email of new bids and upcoming recompetes, ranked by fit</li>
+          <li>Incumbent snapshot for every recompete</li>
+          <li>Monthly PDF brief and sortable CSV spreadsheet</li>
+          <li>First brief free, no card needed</li>
           <li>Cancel anytime</li>
         </ul>
+        <p class="price-note">No payment is taken on this page. Paid subscriptions start at launch.</p>
       </div>
       <form class="reserve" id="reserve-form" action="mailto:a93fga3q@mail.grokbot.com" method="get">
-        <h3>Reserve a founding spot</h3>
+        <h3>Request your brief</h3>
         <p class="hint">Fill this in and press the button. It opens a prefilled email in your email app, addressed to us. Nothing is sent until you press send in your email app.</p>
         <div class="field">
           <label for="name">Name</label>
-          <input type="text" id="name" name="name" autocomplete="off">
-        </div>
-        <div class="field">
-          <label for="email">Work email</label>
-          <input type="email" id="email" name="email" autocomplete="off">
+          <input type="text" id="name" name="name" autocomplete="name" required>
         </div>
         <div class="field">
           <label for="company">Company</label>
-          <input type="text" id="company" name="company" autocomplete="organization">
+          <input type="text" id="company" name="company" autocomplete="organization" required>
         </div>
         <div class="field">
-          <label for="focus">NAICS focus</label>
-          <input type="text" id="focus" name="focus" value="541512 — Computer Systems Design Services">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
         </div>
-        <button class="btn btn-primary" type="submit">Request founding access · $99/month</button>
+        <div class="field">
+          <label for="focus">Your NAICS codes (up to 3)</label>
+          <textarea id="focus" name="focus" placeholder="e.g. 541512, 561720, 541930" required></textarea>
+        </div>
+        <fieldset class="plans">
+          <legend>Choose an option</legend>
+          <label class="plan"><input type="radio" name="plan" value="free" checked> Just send my free brief</label>
+          <label class="plan"><input type="radio" name="plan" value="monthly"> Founding pre-order · $49/month</label>
+          <label class="plan"><input type="radio" name="plan" value="annual"> Founding pre-order · $490/year</label>
+        </fieldset>
+        <button class="btn btn-primary" type="submit" id="submit-btn">Request my free brief</button>
         <p class="form-msg" id="form-msg" role="status"></p>
-        <p class="fineprint">Or email <a class="mail-link" href="mailto:a93fga3q@mail.grokbot.com?subject=Founding%20access%20request%20%E2%80%94%20Federal%20IT%20Contract%20Brief">a93fga3q@mail.grokbot.com</a> directly with your company name and NAICS focus to reserve founding access.</p>
-        <p class="fineprint">No payment is taken on this page.</p>
+        <p class="fineprint">Or email <a class="mail-link" href="mailto:a93fga3q@mail.grokbot.com?subject=Gov%20Contract%20Brief%20request">a93fga3q@mail.grokbot.com</a> directly with your company name, up to 3 NAICS codes, and the option you want.</p>
+        <p class="fineprint">No payment is taken and no card is needed on this page. If you pre-order, we'll reply to confirm before anything is charged.</p>
       </form>
     </div>
+    <p class="compare">For context, searchable contracting platforms list their own pricing: <a href="https://govtribe.com/plans" rel="nofollow noopener">GovTribe</a> shows $1,900 per seat per year for one seat, and <a href="https://www.highergov.com/pricing/" rel="nofollow noopener">HigherGov</a> shows $500 per year for its one-user Starter plan (both checked Dec 28, 2026). Those are broader do-it-yourself software tools. Gov Contract Brief is a narrower service that sends you curated analysis. We are not affiliated with either company.</p>
   </div>
 </section>
 
@@ -255,9 +307,14 @@
   <div class="wrap">
     <p class="kicker">Questions</p>
     <h2>Good to know</h2>
-    <details open><summary>Where does the data come from?</summary><p>From USAspending.gov, the U.S. Department of the Treasury's public federal spending site, using prime contract awards coded to NAICS 541512.</p></details>
+    <details open><summary>Is this available now?</summary><p>Not yet. Gov Contract Brief is taking founding-member pre-orders. Weekly emails and monthly briefs start at launch. You can request a free first brief now, and we'll reply by email.</p></details>
+    <details><summary>Do I need a card for the free brief?</summary><p>No. The first brief is free and no card is needed.</p></details>
+    <details><summary>Can I use my own industry codes?</summary><p>Yes. You can pick any 3 NAICS codes. The IT services brief on this page is one example.</p></details>
+    <details><summary>How is fit ranked?</summary><p>At launch, each item will be matched to the NAICS codes you choose and placed in ranked order, best fit first.</p></details>
+    <details><summary>Where does the data come from?</summary><p>Award and recompete figures come from USAspending.gov, the U.S. Department of the Treasury's public federal spending site, using prime contract awards for each NAICS code. New bids in the weekly email will come from public federal solicitation notices.</p></details>
+    <details><summary>Is this a vendor directory?</summary><p>No. You get analysis for your chosen codes, with a monthly CSV of the awards behind it.</p></details>
     <details><summary>Is a recompete date a guarantee that work will be rebid?</summary><p>No. An end date is the current period of performance reported by the agency, and option years can extend it. Task and delivery orders end with their own order period, which may differ from the end of the parent contract.</p></details>
-    <details><summary>Is this a list of open solicitations?</summary><p>No. It is research on past awards and upcoming end dates, for information only. Always check official notices before bidding.</p></details>
+    <details><summary>Is the sample a list of open solicitations?</summary><p>No. The sample is research on past awards and upcoming end dates. All briefs are for information only. Always check official notices before bidding.</p></details>
   </div>
 </section>
 
@@ -273,20 +330,50 @@
   var TO = 'a93fga3q@mail.grokbot.com';
   var form = document.getElementById('reserve-form');
   var msg = document.getElementById('form-msg');
+  var btn = document.getElementById('submit-btn');
+  var PLANS = {
+    free: {
+      label: 'Just send my free brief',
+      subject: 'Free brief request',
+      button: 'Request my free brief',
+      intro: 'Please send my free Gov Contract Brief for the NAICS codes below.'
+    },
+    monthly: {
+      label: 'Founding pre-order, $49/month',
+      subject: 'Founding pre-order ($49/month)',
+      button: 'Pre-order · $49/month',
+      intro: 'I would like to pre-order Gov Contract Brief at the $49/month founding price, and receive my free first brief.'
+    },
+    annual: {
+      label: 'Founding pre-order, $490/year',
+      subject: 'Founding pre-order ($490/year)',
+      button: 'Pre-order · $490/year',
+      intro: 'I would like to pre-order Gov Contract Brief at the $490/year founding price, and receive my free first brief.'
+    }
+  };
   function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+  function plan() { var c = form.querySelector('input[name=plan]:checked'); return PLANS[c ? c.value : 'free']; }
+  function sync() { btn.textContent = plan().button; }
+  Array.prototype.forEach.call(form.querySelectorAll('input[name=plan]'), function (r) { r.addEventListener('change', sync); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-plan]'), function (a) {
+    a.addEventListener('click', function () { form.querySelector('input[name=plan][value=' + a.getAttribute('data-plan') + ']').checked = true; sync(); });
+  });
+  sync();
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    var p = plan();
     var name = val('name'), email = val('email'), company = val('company'), focus = val('focus');
-    var subject = 'Founding access request — Federal IT Contract Brief' + (company ? ' — ' + company : '');
+    var subject = p.subject + ' — Gov Contract Brief' + (company ? ' — ' + company : '');
     var body = [
       'Hello,',
       '',
-      'I would like to reserve founding access to the Federal IT Contract Brief ($99/month).',
+      p.intro,
       '',
       'Name: ' + name,
       'Company: ' + company,
-      'Work email: ' + email,
-      'NAICS focus: ' + focus,
+      'Email: ' + email,
+      'NAICS codes: ' + focus,
+      'Option: ' + p.label,
       '',
       'Thank you.'
     ].join('\n');
